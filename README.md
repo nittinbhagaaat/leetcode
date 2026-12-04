@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/a4appIe/leetcode/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/a4appIe/leetcode/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/a4appIe/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/nittinbhagaaat/leetcode/tree/master/0796-rotate-string) |
 ## Simulation
 |  |
 | ------- |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/a4appIe/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/nittinbhagaaat/leetcode/tree/master/0796-rotate-string) |
 ## Trie
 |  |
 | ------- |
